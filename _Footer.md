@@ -1,3 +1,15 @@
+# POKEDEX
+
+**Nº024**
+![alt text](https://github.com/Fer99Nando/Markdown/blob/master/Images/pikachu.png)
+
+| Tabla      | Valores        |
+| ------------- |:-------------:|
+| altura    | 0.4m |
+| Categoria     | Raton |
+| Sexo   |     |
+| Tipo | Electrico     |
+| Habilidad | electricidad estatica     |
 
 
 
