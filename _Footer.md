@@ -12,6 +12,6 @@
 | Tipo | ![alt text](https://github.com/Fer99Nando/Markdown/blob/master/Images/Types/Electric.png)|
 | Habilidad | electricidad estatica |
 
-[![alt text](https://github.com/Fer99Nando/Markdown/blob/master/Images/Pichu.png)(https://github.com/Fer99Nando/Markdown/wiki/_new)
+[![alt text](https://github.com/Fer99Nando/Markdown/blob/master/Images/Pichu.png)(https://github.com/Fer99Nando/Markdown/wiki/PICHU)
 ![alt text](https://github.com/Fer99Nando/Markdown/blob/master/Images/Raichu.png) 
 ![alt text](https://github.com/Fer99Nando/Markdown/blob/master/Images/Raichu_(Alola).png)
