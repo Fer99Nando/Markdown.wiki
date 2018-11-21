@@ -1,4 +1,4 @@
-#POKEDEX
+#pokedex
 
 PICHU
 Nº 023
